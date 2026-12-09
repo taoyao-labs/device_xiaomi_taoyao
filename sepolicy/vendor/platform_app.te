@@ -59,3 +59,7 @@ allow platform_app vendor_qdsp_device:chr_file { open read write ioctl };
 allow platform_app_36 vendor_qdsp_device:chr_file { open read write ioctl };
 allow platform_app vendor_xdsp_device:chr_file { open read write ioctl };
 allow platform_app_36 vendor_xdsp_device:chr_file { open read write ioctl };
+
+# CPU info (config_cpuTempSensor)
+allow platform_app sysfs_thermal:dir search;
+allow platform_app sysfs_thermal:{ file lnk_file } r_file_perms;
