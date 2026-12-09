@@ -568,6 +568,18 @@
     },
     {
       "PowerHint": "GAME",
+      "Node": "UclampTALatency",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "CPUBigPlusClusterMinFreq",
+      "Duration": 0,
+      "Value": "1075200"
+    },
+    {
+      "PowerHint": "GAME",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 0,
       "Value": "1075200"
